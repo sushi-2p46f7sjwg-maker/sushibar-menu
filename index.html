@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#8f1f2d" />
+    <meta name="description" content="ひろめ市場スシバルのQRメニュー" />
+    <title>ひろめ市場 スシバル QRメニュー</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="screen home-screen is-active" data-screen="home">
+        <img
+          class="welcome-image"
+          src="./assets/sushibar_welcome.jpg"
+          alt="ひろめ市場スシバルの歓迎画像"
+          width="977"
+          height="712"
+        />
+        <div class="home-actions" aria-label="メニュー選択">
+          <button class="main-button drink-button" type="button" data-go="drinks">飲み物</button>
+          <button class="main-button" type="button" data-go="food" data-food-tab="sushi">寿司</button>
+          <button class="main-button" type="button" data-go="food" data-food-tab="sashimi">刺身</button>
+          <button class="main-button" type="button" data-go="food" data-food-tab="side">一品料理</button>
+        </div>
+      </section>
+
+      <section class="screen food-screen" data-screen="food" hidden>
+        <header class="screen-header">
+          <button class="back-button" type="button" data-go="home" aria-label="トップへ戻る">←</button>
+          <div>
+            <p>フードメニュー</p>
+            <h1>お食事</h1>
+          </div>
+        </header>
+
+        <nav class="tabs" aria-label="フードカテゴリ">
+          <button class="is-active" type="button" data-food-tab="sushi">寿司</button>
+          <button type="button" data-food-tab="sashimi">刺身</button>
+          <button type="button" data-food-tab="side">一品料理</button>
+        </nav>
+
+        <section class="menu-panel is-active" data-food-panel="sushi">
+          <div class="menu-list" data-menu="sushi"></div>
+        </section>
+        <section class="menu-panel" data-food-panel="sashimi" hidden>
+          <div class="menu-list" data-menu="sashimi"></div>
+        </section>
+        <section class="menu-panel" data-food-panel="side" hidden>
+          <div class="menu-list" data-menu="side"></div>
+        </section>
+      </section>
+
+      <section class="screen drink-screen" data-screen="drinks" hidden>
+        <header class="screen-header">
+          <button class="back-button" type="button" data-go="home" aria-label="トップへ戻る">←</button>
+          <div>
+            <p>ドリンクメニュー</p>
+            <h1>飲み物</h1>
+          </div>
+        </header>
+
+        <div class="drink-visual">
+          <img
+            src="./assets/drink_girls.jpg"
+            alt="しゅわしゅわちゃん、さんきんちゃん、ノンアルちゃん"
+            width="869"
+            height="1884"
+            data-hide-on-error
+          />
+          <div class="drink-names">
+            <span>しゅわしゅわちゃん</span>
+            <span>さんきんちゃん</span>
+            <span>ノンアルちゃん</span>
+          </div>
+        </div>
+
+        <p class="drink-notice">
+          飲み物のお持ち込みはご遠慮ください。<br />
+          お飲み物はスシバルでご注文をお願いいたします。
+        </p>
+
+        <div class="menu-list" data-menu="drinks"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

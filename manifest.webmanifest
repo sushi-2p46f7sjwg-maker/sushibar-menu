@@ -1,0 +1,19 @@
+{
+  "name": "ひろめ市場 スシバル QRメニュー v3",
+  "short_name": "スシバル v3",
+  "description": "ひろめ市場スシバルのQRメニュー",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdf7",
+  "theme_color": "#8f1f2d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
